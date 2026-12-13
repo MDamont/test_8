@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PPP",
+  "P#P",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:oak_planks"
+  },
+  "#": {
+   "item": "minecraft:paper"
+  }
+ },
+ "result": {
+  "id": "transport_office:transport_board",
+  "count": 1
+ }
+}

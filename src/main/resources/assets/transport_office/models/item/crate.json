@@ -1,0 +1,63 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "transport_office:item/crate_empty",
+  "layer1": "transport_office:item/crate_boards"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "transport_office:item/crate_grain"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "transport_office:item/crate_coal"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "transport_office:item/crate_fish"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "transport_office:item/crate_milk"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "transport_office:item/crate_apples"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "transport_office:item/crate_wood"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "transport_office:item/crate_ore"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "transport_office:item/crate_ingots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "transport_office:item/crate_cloth"
+  }
+ ]
+}

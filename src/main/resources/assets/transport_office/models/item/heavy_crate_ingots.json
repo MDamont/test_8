@@ -1,0 +1,23 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "transport_office:item/filling_ingots",
+  "layer1": "transport_office:item/heavy_crate_boards"
+ },
+ "display": {
+  "thirdperson_lefthand": {
+   "scale": [
+    0.01,
+    0.01,
+    0.01
+   ]
+  },
+  "thirdperson_righthand": {
+   "scale": [
+    0.01,
+    0.01,
+    0.01
+   ]
+  }
+ }
+}

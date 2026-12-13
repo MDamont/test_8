@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "transport_office:item/filling_ore",
+  "layer1": "transport_office:item/crate_boards"
+ }
+}

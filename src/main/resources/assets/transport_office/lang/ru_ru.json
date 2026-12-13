@@ -1,0 +1,17 @@
+{
+ "item.transport_office.crate": "Ящик",
+ "item.transport_office.heavy_crate": "Тяжёлый ящик",
+ "block.transport_office.transport_board": "Доска заказов",
+ "filling.transport_office.grain": "Зерно",
+ "filling.transport_office.coal": "Уголь",
+ "filling.transport_office.fish": "Рыба",
+ "filling.transport_office.milk": "Молоко",
+ "filling.transport_office.apples": "Яблоки",
+ "filling.transport_office.wood": "Дрова",
+ "filling.transport_office.ore": "Руда",
+ "filling.transport_office.ingots": "Слитки",
+ "filling.transport_office.cloth": "Ткани",
+ "item.transport_office.waybill": "Накладная",
+ "block.transport_office.crate": "Ящик",
+ "block.transport_office.heavy_crate": "Тяжёлый ящик"
+}

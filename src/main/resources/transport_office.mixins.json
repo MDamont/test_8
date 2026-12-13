@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.transportoffice.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ItemEntityMixin"],
+  "client": ["PlayerModelMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

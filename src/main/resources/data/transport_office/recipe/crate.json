@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PPP",
+  "P P",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:oak_planks"
+  }
+ },
+ "result": {
+  "id": "transport_office:crate",
+  "count": 1
+ }
+}

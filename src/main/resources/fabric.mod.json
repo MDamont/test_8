@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "transport_office",
+  "version": "${version}",
+  "name": "Транспортная контора",
+  "description": "Доска заказов на перевозку грузов: ящики, сроки, награды. Для телег и обозов.",
+  "authors": [
+    "you"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.transportoffice.TransportOffice"
+    ],
+    "client": [
+      "com.transportoffice.client.TransportOfficeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "transport_office.mixins.json"
+  ]
+}

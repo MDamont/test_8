@@ -1,0 +1,17 @@
+{
+ "item.transport_office.crate": "Crate",
+ "item.transport_office.heavy_crate": "Heavy Crate",
+ "block.transport_office.transport_board": "Order Board",
+ "filling.transport_office.grain": "Grain",
+ "filling.transport_office.coal": "Coal",
+ "filling.transport_office.fish": "Fish",
+ "filling.transport_office.milk": "Milk",
+ "filling.transport_office.apples": "Apples",
+ "filling.transport_office.wood": "Firewood",
+ "filling.transport_office.ore": "Ore",
+ "filling.transport_office.ingots": "Ingots",
+ "filling.transport_office.cloth": "Cloth",
+ "item.transport_office.waybill": "Waybill",
+ "block.transport_office.crate": "Crate",
+ "block.transport_office.heavy_crate": "Heavy Crate"
+}

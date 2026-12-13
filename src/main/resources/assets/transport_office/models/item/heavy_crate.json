@@ -1,0 +1,79 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "transport_office:item/crate_empty",
+  "layer1": "transport_office:item/heavy_crate_boards"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "transport_office:item/heavy_crate_grain"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "transport_office:item/heavy_crate_coal"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "transport_office:item/heavy_crate_fish"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "transport_office:item/heavy_crate_milk"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "transport_office:item/heavy_crate_apples"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "transport_office:item/heavy_crate_wood"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "transport_office:item/heavy_crate_ore"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "transport_office:item/heavy_crate_ingots"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "transport_office:item/heavy_crate_cloth"
+  }
+ ],
+ "display": {
+  "thirdperson_lefthand": {
+   "scale": [
+    0.01,
+    0.01,
+    0.01
+   ]
+  },
+  "thirdperson_righthand": {
+   "scale": [
+    0.01,
+    0.01,
+    0.01
+   ]
+  }
+ }
+}
